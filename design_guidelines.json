@@ -1,0 +1,235 @@
+{
+  "theme": "hybrid_martial_arts",
+  "archetype": "THE PERFORMANCE PRO / JAPANESE MARTIAL TRADITION HYBRID",
+  "colors": {
+    "primary": "#9E1B24",
+    "primary_dark": "#7A131A",
+    "primary_light": "#C92A35",
+    "background_dark": "#0B0B0C",
+    "background_light": "#F8F9FA",
+    "surface_white": "#FFFFFF",
+    "text_anthracite": "#2D3139",
+    "text_muted": "#6C727F",
+    "border_subtle": "#E2E8F0",
+    "border_dark": "rgba(255, 255, 255, 0.12)",
+    "accent_gold": "#D4AF37",
+    "accent_gold_dark": "#996515",
+    "surfaces": [
+      {
+        "name": "page_light",
+        "kind": "solid",
+        "bg": "#F8F9FA",
+        "on_bg": "#0B0B0C",
+        "on_bg_muted": "#525866",
+        "roles": {
+          "link": "#9E1B24",
+          "error": "#B91C1C",
+          "success": "#15803D"
+        }
+      },
+      {
+        "name": "panel_white",
+        "kind": "solid",
+        "bg": "#FFFFFF",
+        "on_bg": "#0B0B0C",
+        "on_bg_muted": "#525866",
+        "roles": {
+          "link": "#9E1B24",
+          "error": "#B91C1C",
+          "success": "#15803D"
+        }
+      },
+      {
+        "name": "banner_dark",
+        "kind": "solid",
+        "bg": "#0B0B0C",
+        "on_bg": "#F8F9FA",
+        "on_bg_muted": "#9CA3AF",
+        "roles": {
+          "link": "#F87171",
+          "error": "#EF4444",
+          "success": "#34D399"
+        }
+      },
+      {
+        "name": "cta_bordeaux",
+        "kind": "solid",
+        "bg": "#9E1B24",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#FED7D7",
+        "roles": {
+          "link": "#FFFFFF",
+          "error": "#FEE2E2",
+          "success": "#DCFCE7"
+        }
+      },
+      {
+        "name": "badge_gold",
+        "kind": "solid",
+        "bg": "#FEF3C7",
+        "on_bg": "#78350F",
+        "on_bg_muted": "#92400E"
+      },
+      {
+        "name": "hero_overlay",
+        "kind": "image",
+        "contrast_against": "#121214",
+        "guarantee": "scrim: linear-gradient(180deg, rgba(11,11,12,0.92) 0%, rgba(11,11,12,0.78) 50%, rgba(11,11,12,0.95) 100%)",
+        "on_bg": "#F8F9FA",
+        "on_bg_muted": "#D1D5DB",
+        "roles": {
+          "link": "#FCA5A5",
+          "error": "#F87171",
+          "success": "#4ADE80"
+        }
+      },
+      {
+        "name": "nav_sticky",
+        "kind": "glass",
+        "contrast_against": "#0B0B0C",
+        "guarantee": "backdrop-blur-xl bg-[#0B0B0C]/95 border-b border-white/10",
+        "on_bg": "#F8F9FA",
+        "on_bg_muted": "#9CA3AF",
+        "roles": {
+          "link": "#F87171",
+          "error": "#EF4444",
+          "success": "#34D399"
+        }
+      },
+      {
+        "name": "admin_sidebar",
+        "kind": "solid",
+        "bg": "#121214",
+        "on_bg": "#F8F9FA",
+        "on_bg_muted": "#9CA3AF",
+        "roles": {
+          "link": "#F87171",
+          "error": "#EF4444",
+          "success": "#34D399"
+        }
+      }
+    ],
+    "accent": "#9E1B24",
+    "on_accent": "#FFFFFF"
+  },
+  "typography": {
+    "font_family_heading": "Outfit, sans-serif",
+    "font_family_body": "DM Sans, sans-serif",
+    "font_family_mono": "JetBrains Mono, monospace",
+    "scale_px": {
+      "display": 56,
+      "h1": 44,
+      "h2": 32,
+      "h3": 24,
+      "h4": 20,
+      "body": 16,
+      "caption": 14
+    },
+    "heading_style": "font-black uppercase tracking-tight italic",
+    "tagline_style": "tracking-[0.25em] uppercase text-xs sm:text-sm font-semibold text-[#9E1B24]"
+  },
+  "entry_surfaces": {
+    "/": "dark hero with bold italic headline, seigaiha wave pattern accents, quick stat pills, and white cards below for disciplines",
+    "/le-club": "dark editorial header with club history, 4 core values cards with bordeaux icons, and teachers grid",
+    "/disciplines": "split martial arts showcase with interactive Judo vs JJB comparison matrix and benefit tabs",
+    "/disciplines/judo": "detailed Judo presentation with belt system, philosophy, techniques, and Trappes schedule link",
+    "/disciplines/jjb": "detailed Brazilian Jiu-Jitsu presentation with gi/no-gi overview, submission art, and Trappes schedule link",
+    "/horaires": "interactive schedule matrix with discipline and day filters, dojo location info, and WhatsApp registration card",
+    "/inscriptions": "registration steps guide, medical requirements, membership fees, and pre-registration form with direct WhatsApp dispatch",
+    "/actualites": "curated editorial news feed with category badges, date stamps, and detail modal/view",
+    "/competitions": "tournament timeline with gold/silver/bronze medal highlights and JJT78 athlete podium results",
+    "/evenements": "chronological stage/event list with vertical stacked day-month badges and WhatsApp registration",
+    "/galerie": "filterable photo gallery (Tous, Judo, JJB, Stages) with responsive lightbox modal view",
+    "/contact": "Trappes dojo location overview with interactive Google Maps embed, phone/email coords, and direct WhatsApp contact form",
+    "/mentions-legales": "clean legal documentation layout with table of contents and GDPR compliance mentions",
+    "/confidentialite": "privacy policy structure detailing member data management and contact rights",
+    "/admin/login": "atmospheric dark martial arts login panel with demo credentials hint and secure session handling",
+    "/admin": "high-density modern admin dashboard managing news, schedules, events, medals, teachers, gallery, and contact messages"
+  },
+  "visual_enhancers": {
+    "japanese_motifs": "Subtle Japanese Seigaiha (wave) and Asanoha (hemp leaf) SVG patterns in footer/hero overlays for martial heritage authenticity",
+    "stamp_accent": "Traditional Japanese Hanko / Seal red square badge aesthetic with 'JJT 78' in white",
+    "borders": "1px crisp borders using rgba(255,255,255,0.12) on dark surfaces and #E2E8F0 on white surfaces",
+    "shadows": "Diffuse elevation shadow-[0_10px_30px_rgba(0,0,0,0.08)] on light cards, inner glow on bordeaux buttons",
+    "buttons": "Pill & athletic sharp corners, high saturation bordeaux #9E1B24 with hover state #7A131A, crisp active scale effects"
+  },
+  "image_urls": {
+    "hero_martial_arts": {
+      "url": "https://images.unsplash.com/photo-1564415315949-7a0c4c73aab4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHwzfHxqaXUlMjBqaXRzdSUyMG1hcnRpYWwlMjBhcnRzfGVufDB8fHx8MTc5NTk1MTM2N3ww&ixlib=rb-4.1.0&q=85",
+      "description": "Dynamic martial arts ground combat and grappling in competition",
+      "category": "hero_background"
+    },
+    "judo_belt_gi": {
+      "url": "https://images.unsplash.com/photo-1656653121475-e33829581294?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHwxfHxqaXUlMjBqaXRzdSUyMG1hcnRpYWwlMjBhcnRzfGVufDB8fHx8MTc5NTk1MTM2N3ww&ixlib=rb-4.1.0&q=85",
+      "description": "Martial artist tying black belt around white judogi",
+      "category": "disciplines_judo"
+    },
+    "jjb_ground_action": {
+      "url": "https://images.unsplash.com/photo-1564415315949-7a0c4c73aab4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHwzfHxqaXUlMjBqaXRzdSUyMG1hcnRpYWwlMjBhcnRzfGVufDB8fHx8MTc5NTk1MTM2N3ww&ixlib=rb-4.1.0&q=85",
+      "description": "Two Brazilian Jiu-Jitsu practitioners in guard & armbar submission struggle",
+      "category": "disciplines_jjb"
+    },
+    "dojo_tatami_session": {
+      "url": "https://images.unsplash.com/photo-1788550524007-f52e0bacd630?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwxfHxqdWRvJTIwYXRobGV0ZSUyMGRvam98ZW58MHx8fHwxNzk1OTUxMzY3fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Martial arts athlete kneeling respectfully on dojo mats",
+      "category": "club_values"
+    },
+    "technique_posture": {
+      "url": "https://images.unsplash.com/photo-1656653424873-8491cd7bf5f8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHw0fHxqaXUlMjBqaXRzdSUyMG1hcnRpYWwlMjBhcnRzfGVufDB8fHx8MTc5NTk1MTM2N3ww&ixlib=rb-4.1.0&q=85",
+      "description": "Martial artist in black belt stance ready for combat",
+      "category": "teacher_showcase"
+    },
+    "aerial_technique": {
+      "url": "https://images.unsplash.com/photo-1514050566906-8d077bae7046?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHwyfHxqaXUlMjBqaXRzdSUyMG1hcnRpYWwlMjBhcnRzfGVufDB8fHx8MTc5NTk1MTM2N3ww&ixlib=rb-4.1.0&q=85",
+      "description": "Athletic flying kick and projection martial art stunt",
+      "category": "events_stages"
+    }
+  },
+  "component_structure": {
+    "app_shell": "frontend/src/App.tsx",
+    "theme_css": "frontend/src/index.css",
+    "navigation_header": "frontend/src/components/Navbar.tsx",
+    "footer": "frontend/src/components/Footer.tsx",
+    "whatsapp_button": "frontend/src/components/WhatsAppCTA.tsx",
+    "logo_badge": "frontend/src/components/LogoJJT78.tsx",
+    "japanese_patterns": "frontend/src/components/JapanesePattern.tsx",
+    "pages": {
+      "home": "frontend/src/pages/Home.tsx",
+      "club": "frontend/src/pages/Club.tsx",
+      "disciplines": "frontend/src/pages/Disciplines.tsx",
+      "disciplines_judo": "frontend/src/pages/Judo.tsx",
+      "disciplines_jjb": "frontend/src/pages/JJB.tsx",
+      "schedules": "frontend/src/pages/Schedules.tsx",
+      "inscriptions": "frontend/src/pages/Inscriptions.tsx",
+      "news": "frontend/src/pages/News.tsx",
+      "competitions": "frontend/src/pages/Competitions.tsx",
+      "events": "frontend/src/pages/Events.tsx",
+      "gallery": "frontend/src/pages/Gallery.tsx",
+      "contact": "frontend/src/pages/Contact.tsx",
+      "legal": "frontend/src/pages/Legal.tsx",
+      "privacy": "frontend/src/pages/Privacy.tsx",
+      "admin_login": "frontend/src/pages/admin/AdminLogin.tsx",
+      "admin_dashboard": "frontend/src/pages/admin/AdminDashboard.tsx"
+    }
+  },
+  "whatsapp_integration": {
+    "phone_number": "+33600000000",
+    "default_messages": {
+      "registration": "Bonjour JJT78, je souhaite me pré-inscrire au club (Nom: {name}, Âge: {age}, Discipline: {discipline}).",
+      "contact": "Bonjour JJT78, j'ai une question concernant le club : {message}",
+      "event": "Bonjour JJT78, je souhaite m'inscrire au stage : {event_title} ({name})."
+    },
+    "generator_rule": "Every contact and registration form must generate a valid `https://wa.me/33600000000?text=...` URI using encodeURIComponent and open it in a new window, while also logging the submission locally."
+  },
+  "instructions_to_main_agent": [
+    "1. Adhere strictly to the requested color palette: Deep Black (#0B0B0C) for nav, banners & footer; Bordeaux Red (#9E1B24) for CTAs, badges, and active tabs; Off-White (#F8F9FA) & Pure White (#FFFFFF) for main reading sections; Anthracite (#2D3139) for text.",
+    "2. Fonts: Configure `@fontsource-variable/outfit` for bold headings and `@fontsource-variable/dm-sans` for clear, readable body copy in `frontend/src/index.css`.",
+    "3. Logo JJT78: Build a custom crisp SVG/Component badge with Japanese torii / martial circle motif, red/black round badge 'JUDO JU-JITSU BRÉSILIEN TRAPPES 78' and central 'JJT 78' monogram so the site looks complete even before user uploads the final raster logo.",
+    "4. Navigation: Desktop must show all main links (Accueil, Le club, Disciplines [with dropdown or quick links to Judo / JJB], Horaires, Inscriptions, Actualités, Compétitions, Événements, Galerie, Contact) + Bordeaux CTA 'Rejoindre le club'. Mobile drawer with high contrast.",
+    "5. WhatsApp Integration: Pre-registration and Contact forms MUST dispatch formatted WhatsApp messages to `wa.me/33600000000?text=...` as requested by user choices.",
+    "6. Location: Keep location generic as 'Trappes (Yvelines) — Divers Dojos & Gymnases Municipaux' with interactive map embed centered on Trappes 78190.",
+    "7. Admin Module: Implement full functional dark admin portal (`/admin/login` and `/admin`) with tabs to manage News, Schedules, Events, Competitions & Medals, Teachers, Gallery photos, and incoming contact inquiries. Include demo credentials hint: `admin@jjt78.fr` / `jjt78admin` with instant one-click autofill.",
+    "8. Testing Attributes: Ensure all buttons, links, inputs, and modals have explicit `data-testid` attributes (e.g. `data-testid='hero-join-btn'`, `data-testid='filter-judo'`, `data-testid='whatsapp-submit-btn'`).",
+    "9. Mock Data: Seed realistic French martial arts data: teachers with black belt grades (5e Dan Judo, Ceinture Noire JJB IBJJF), medals (Championnat d'Île-de-France, Open de Paris, Tournoi des Yvelines), and schedules split across Baby Judo, Enfants, Ados, Adultes Loisir & Compétition, JJB Gi & No-Gi."
+  ]
+}
